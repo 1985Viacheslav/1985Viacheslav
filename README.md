@@ -45,6 +45,19 @@ Open to collaboration as a contractor · Also considering leadership / IT Direct
 
 ---
 
+## 🎶 Hobbies & Interests
+
+- ⚽ **Sports & Active Lifestyle:** football (soccer), tennis, billiards, fitness, cycling  
+- 🎸 **Music:** rock, live concerts, karaoke singing  
+- 🎣 **Outdoors & Travel:** fishing, nature trips, exploring new countries and cultures  
+- 📷 **Creativity:** photography, content creation, new ideas  
+- 💼 **Professional Growth:** participation in business communities, conferences and forums  
+- 🤝 **Mentorship:** guiding, mentoring, coaching, knowledge sharing  
+- 🚀 **Entrepreneurship & Investments:** building projects, strategic management, investing in tech/startups  
+- 🧠 **Personal Development:** philosophy, psychology, continuous learning and self-improvement  
+
+---
+
 ## 🤝 Open to collaboration
 
 - AI and **business process automation** projects  
@@ -117,12 +130,25 @@ Open to collaboration as a contractor · Also considering leadership / IT Direct
 
 ---
 
+## 🎶 Увлечения и интересы
+
+- ⚽ **Спорт и активный образ жизни:** футбол, теннис, бильярд, фитнес, велосипед  
+- 🎸 **Музыка:** рок, концерты, караоке (люблю петь)  
+- 🎣 **Природа и путешествия:** рыбалка, походы, новые страны и культуры  
+- 📷 **Творчество:** фотография, создание контента, новые идеи  
+- 💼 **Профессиональное развитие:** участие в бизнес-сообществах, конференциях и форумах  
+- 🤝 **Наставничество:** менторство, коучинг, передача знаний  
+- 🚀 **Предпринимательство и инвестиции:** проекты, стратегический менеджмент, инвестиции в технологии и стартапы  
+- 🧠 **Личностное развитие:** философия, психология, постоянное обучение и самосовершенствование  
+
+---
+
 ## 🤝 Открыт к сотрудничеству
 
 - Проекты в области **AI и автоматизации бизнес-процессов**  
 - Разработка и внедрение **цифровых ассистентов и интеграций**  
 - **Стратегический и ИТ-менеджмент**, консалтинг, менторство  
-- Сильные предложения на роль **Руководителя/ИТ-директора**
+- Сильные предложения на роль **Руководителя/ИТ-директора**  
 
 ---
 
@@ -137,19 +163,3 @@ Open to collaboration as a contractor · Also considering leadership / IT Direct
 <p align="center">
 🌍 Соединяю технические компетенции, стратегический менеджмент и лидерский опыт, чтобы создавать решения на стыке бизнеса и технологий.
 </p>
-
-
-<!--
-**1985Viacheslav/1985Viacheslav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
